@@ -1,0 +1,11 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "cases": [
+      { "when": "microphone", "model": { "type": "minecraft:model", "model": "gameshow:item/microphone" } },
+      { "when": "game_token", "model": { "type": "minecraft:model", "model": "gameshow:item/game_token" } }
+    ],
+    "fallback": { "type": "minecraft:model", "model": "minecraft:item/echo_shard" }
+  }
+}
