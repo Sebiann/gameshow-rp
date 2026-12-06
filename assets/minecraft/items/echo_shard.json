@@ -4,7 +4,8 @@
     "property": "minecraft:custom_model_data",
     "cases": [
       { "when": "microphone", "model": { "type": "minecraft:model", "model": "gameshow:item/microphone" } },
-      { "when": "game_token", "model": { "type": "minecraft:model", "model": "gameshow:item/game_token" } }
+      { "when": "game_token", "model": { "type": "minecraft:model", "model": "gameshow:item/game_token" } },
+      { "when": "gravestone_base", "model": { "type": "minecraft:model", "model": "gameshow:item/gravestone_base" } }
     ],
     "fallback": { "type": "minecraft:model", "model": "minecraft:item/echo_shard" }
   }
