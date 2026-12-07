@@ -1,0 +1,6 @@
+{
+	"parent": "gameshow:item/gravestone_base",
+	"textures": {
+		"4": "gameshow:item/gravestone_3"
+	}
+}
