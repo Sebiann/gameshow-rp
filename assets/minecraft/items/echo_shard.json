@@ -17,7 +17,8 @@
       { "when": "gravestone_9", "model": { "type": "minecraft:model", "model": "gameshow:item/gravestone_9" } },
       { "when": "gravestone_10", "model": { "type": "minecraft:model", "model": "gameshow:item/gravestone_10" } },
       { "when": "gravestone_11", "model": { "type": "minecraft:model", "model": "gameshow:item/gravestone_11" } },
-      { "when": "gravestone_12", "model": { "type": "minecraft:model", "model": "gameshow:item/gravestone_12" } }
+      { "when": "gravestone_12", "model": { "type": "minecraft:model", "model": "gameshow:item/gravestone_12" } },
+      { "when": "podium", "model": { "type": "minecraft:model", "model": "gameshow:item/podium" } }
     ],
     "fallback": { "type": "minecraft:model", "model": "minecraft:item/echo_shard" }
   }
