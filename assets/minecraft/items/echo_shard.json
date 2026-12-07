@@ -5,7 +5,19 @@
     "cases": [
       { "when": "microphone", "model": { "type": "minecraft:model", "model": "gameshow:item/microphone" } },
       { "when": "game_token", "model": { "type": "minecraft:model", "model": "gameshow:item/game_token" } },
-      { "when": "gravestone_base", "model": { "type": "minecraft:model", "model": "gameshow:item/gravestone_base" } }
+      { "when": "gravestone_base", "model": { "type": "minecraft:model", "model": "gameshow:item/gravestone_base" } },
+      { "when": "gravestone_1", "model": { "type": "minecraft:model", "model": "gameshow:item/gravestone_1" } },
+      { "when": "gravestone_2", "model": { "type": "minecraft:model", "model": "gameshow:item/gravestone_2" } },
+      { "when": "gravestone_3", "model": { "type": "minecraft:model", "model": "gameshow:item/gravestone_3" } },
+      { "when": "gravestone_4", "model": { "type": "minecraft:model", "model": "gameshow:item/gravestone_4" } },
+      { "when": "gravestone_5", "model": { "type": "minecraft:model", "model": "gameshow:item/gravestone_5" } },
+      { "when": "gravestone_6", "model": { "type": "minecraft:model", "model": "gameshow:item/gravestone_6" } },
+      { "when": "gravestone_7", "model": { "type": "minecraft:model", "model": "gameshow:item/gravestone_7" } },
+      { "when": "gravestone_8", "model": { "type": "minecraft:model", "model": "gameshow:item/gravestone_8" } },
+      { "when": "gravestone_9", "model": { "type": "minecraft:model", "model": "gameshow:item/gravestone_9" } },
+      { "when": "gravestone_10", "model": { "type": "minecraft:model", "model": "gameshow:item/gravestone_10" } },
+      { "when": "gravestone_11", "model": { "type": "minecraft:model", "model": "gameshow:item/gravestone_11" } },
+      { "when": "gravestone_12", "model": { "type": "minecraft:model", "model": "gameshow:item/gravestone_12" } }
     ],
     "fallback": { "type": "minecraft:model", "model": "minecraft:item/echo_shard" }
   }
