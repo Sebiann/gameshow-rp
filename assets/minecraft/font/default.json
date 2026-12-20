@@ -30,6 +30,13 @@
 		},
 		{
 			"type":"bitmap",
+			"file":"font/staff.png",
+			"ascent":7,
+			"height":7,
+			"chars":["\uE004"]
+		},
+		{
+			"type":"bitmap",
 			"file":"font/rarity_special.png",
 			"ascent":9,
 			"height":9,
